@@ -40,7 +40,7 @@ Development Environment
 UI Components  
 • XML Layouts  
 • Android Material Design components  
-
+```
 Project Structure
 
 MeditrackApplicationUsingJAVAandKotlin/
@@ -58,7 +58,7 @@ MeditrackApplicationUsingJAVAandKotlin/
 ├── gradle/
 ├── build.gradle
 └── README.md
-
+```
 markdown
 Copy code
 
