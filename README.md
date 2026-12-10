@@ -1,4 +1,14 @@
 Meditrack Application
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 32 PM (1)" src="https://github.com/user-attachments/assets/6c7a546b-7d84-4ad5-b9ce-4de193d52215" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 32 PM (2)" src="https://github.com/user-attachments/assets/6cf5ba2b-f20e-45c1-971b-6143960ab4ab" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 32 PM" src="https://github.com/user-attachments/assets/4cec9918-cd5a-4cac-a7f4-bd52539032e6" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 32 PM (2)" src="https://github.com/user-attachments/assets/c81c5ad7-5223-4f98-aaea-05686c437ad3" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 32 PM (1)" src="https://github.com/user-attachments/assets/1390b30d-f739-41f2-bf1a-ada929991d02" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 33 PM" src="https://github.com/user-attachments/assets/980a25a9-062d-45ee-9281-d4027475d9a4" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 33 PM (1)" src="https://github.com/user-attachments/assets/fb77e479-9ee8-4bea-92de-4b627f730505" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 28 34 PM" src="https://github.com/user-attachments/assets/809dfe73-76b5-4653-a22e-b69cefdc1cb0" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 33 43 PM" src="https://github.com/user-attachments/assets/98eea040-e99f-428b-9973-36eb89f579e1" />
+<img width="720" height="1600" alt="WhatsApp Image 2024-11-16 at 3 30 16 PM" src="https://github.com/user-attachments/assets/a3cfd791-22fb-4f05-bd8b-ec91dd97da33" />
 
 Meditrack is an Android application developed using Java and Kotlin in Android Studio to assist users in managing and tracking their medication schedules efficiently. The application is designed to improve medication adherence by providing structured reminders, organized records, and a user-friendly mobile interface.
 
@@ -94,3 +104,6 @@ Future Enhancements
 • User authentication and profile management  
 • Analytics for medication adherence  
 • Integration with wearable or health APIs  
+
+
+
